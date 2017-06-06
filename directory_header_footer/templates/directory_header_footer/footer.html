@@ -1,13 +1,13 @@
 {% load static %}
 {% load trans from i18n %}
 {% load external_url from constants_tags %}
-<footer role="contentinfo">
+<footer role="contentinfo" class="ed-bidirectional-layout">
   <div class="footer background--great-blue soft--top">
       <div class="outer-container">
         <div class="footer-section">
           <div class="col-8">
             <a href="https://www.exportingisgreat.gov.uk/" title="Go to the Exporting is Great homepage">
-              <img src="{% static 'images/EiG-logo-stacked.svg' %}" alt="Exporting is Great logo" class="footer-logo">
+              <img src="{% static 'images/EiG-logo-stacked.svg' %}" alt="Exporting is Great logo" class="footer-logo ed-bidirectional-layout-exclude">
             </a>
           </div>
 
@@ -47,11 +47,15 @@
         <div class="footer-bottom">
           <div class="navigation-strip">
             <ul class="list-inline list-separators">
-              <li class="float--left soft--right"><a class="" href="https://www.gov.uk/" title="hm government"><img src="{% static 'images/hm-gov-horizontal.svg' %}"></a></li>
+              <li class="float--left soft--right">
+                <a class="" href="https://www.gov.uk/" title="hm government">
+                  <img src="{% static 'images/hm-gov-horizontal.svg' %}" class="ed-bidirectional-layout-exclude">
+                </a>
+              </li>
               <li class="float--left soft--left footer-links--border"><a class="link--grey"  href="https://www.great.gov.uk/" title="part of great.gov.uk">{% trans 'Part of' %} <strong>great.gov.uk</strong></a></li>
             </ul>
           </div>
-          <div class="footer-copy font-light-grey font-xsmall">
+          <div class="footer-copy font-light-grey font-xsmall ed-bidirectional-layout-exclude">
             <p>&copy; {% trans 'Crown copyright' %} {% now "Y" %}. {% trans 'All rights reserved.' %}</p>
           </div>
         </div>
